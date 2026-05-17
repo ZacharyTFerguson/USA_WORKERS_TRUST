@@ -20,3 +20,14 @@ Modified Caluculator based on earning over the maximum amount. To show how the 1
 How to Clone this. Download it and or use it in the io. Getting there. 
 
 Adding in the future. Model how social secuirity is funded. Model Income Taxes. 
+
+From SSA Handbook 2026 May 17th. This should be handled automatically from employerer. 
+When wages are greater than 2048. (or max/12). Automatically withdraw one dollar for every two till it matches normal distribution of SSA)
+{
+135.
+What is done if you receive more money than you are entitled?
+If you cash a check to which you are not entitled, a refund is ordinarily required. Often the program service center withholds later checks to make up for the overpayment. However, if this is not done you must refund the money.
+
+Contact any convenient Social Security office to find out if a refund is necessary. If so, make the refund to the Social Security office, or program service center that handled the claim. Refunds may be made by check, money order, or other draft payable to the Social Security Administration. Be sure to show your Social Security claim number so that it can be associated with the proper claims folder.
+
+}
